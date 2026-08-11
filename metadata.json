@@ -1,0 +1,6 @@
+{
+  "name": "EduGestion - ERP d'Établissement",
+  "description": "Plateforme globale ERP de gestion d'établissement scolaire et universitaire (académique, pédagogie, finances, personnel, recherche, vie étudiante et IA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
